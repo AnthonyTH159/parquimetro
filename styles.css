@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Inter", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, #eef4fb 0%, #f8fbfe 100%);
+    color: #1f3246;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at top left, rgba(112, 201, 221, 0.18), transparent 22%),
+        radial-gradient(circle at bottom right, rgba(240, 184, 120, 0.16), transparent 16%);
+    pointer-events: none;
+}
+
+.container {
+    width: min(100%, 460px);
+    background: #ffffff;
+    border-radius: 30px;
+    padding: 36px 32px;
+    box-shadow: 0 20px 60px rgba(76, 94, 122, 0.12);
+}
+
+h1 {
+    margin: 0 0 10px;
+    font-size: clamp(2rem, 3vw, 2.4rem);
+    letter-spacing: -0.03em;
+}
+
+p.lead {
+    margin: 0 0 26px;
+    line-height: 1.7;
+    color: #55617a;
+}
+
+.form-group {
+    display: grid;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: 600;
+    color: #3d4f67;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 16px 18px;
+    border-radius: 18px;
+    border: 1px solid #d8e2ec;
+    background: #f7fbff;
+    color: #22304f;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="number"]::placeholder {
+    color: #9bb0c8;
+}
+
+input[type="number"]:focus {
+    border-color: #8ab7d6;
+    box-shadow: 0 0 0 4px rgba(138, 183, 214, 0.18);
+}
+
+button {
+    width: 100%;
+    padding: 16px 18px;
+    border: none;
+    border-radius: 18px;
+    background: #5b95e3;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 16px 28px rgba(91, 149, 227, 0.22);
+    background: #4a82c7;
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+#resultado {
+    margin-top: 24px;
+    min-height: 72px;
+    padding: 20px 22px;
+    background: #f6faff;
+    border: 1px solid #dce8f4;
+    border-radius: 20px;
+    color: #2a3f58;
+    line-height: 1.8;
+}
+
+#resultado span {
+    display: inline-block;
+    margin-top: 8px;
+}
+
+@media (max-width: 520px) {
+    .container {
+        padding: 28px 22px;
+        border-radius: 24px;
+    }
+
+    button,
+    input[type="number"] {
+        font-size: 0.98rem;
+    }
+}
